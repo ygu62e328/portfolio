@@ -1,0 +1,9 @@
+.DS_Store
+.local*
+__pycache__/
+*.pyc
+*.onnx
+*.wav
+*.mp4
+*.jsonl
+.venv/
