@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Elena Gu’s applied AI portfolio. Try interactive examples of motion analysis, Mandarin subtitle alignment and bilingual publishing.">
+<title>Elena Gu · Applied AI projects</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header><a href="./" class="name"><i aria-hidden="true"></i>Elena Gu</a>
+<a href="https://github.com/ygu62e328/ai-portfolio">View on GitHub ↗</a></header>
+<main>
+<section class="intro">
+<h1>Applied AI <span>&amp;</span><br>product design</h1>
+<p>I build tools for people who need to check what a model saw, what a speaker said, or what’s ready to publish.</p>
+</section>
+<nav aria-label="Select project">
+<a href="#steady"><small>01</small>Motion analysis</a>
+<a href="#captions"><small>02</small>Caption timing</a>
+<a href="#catalogue"><small>03</small>Bilingual web</a>
+</nav>
+<article>
+<section class="copy">
+<small id="tag"></small>
+<h2 id="title"></h2><p id="summary"></p>
+<div id="controls" role="group" aria-label="Demo options"></div>
+<p class="note" id="hint"></p>
+<a class="more" id="read">Read the case study ↗</a>
+</section>
+<section class="screen" aria-label="Interactive example">
+<div class="bar"><small id="label"></small><small>Sample data</small></div>
+<div id="display"></div>
+<div aria-live="polite" id="status"></div>
+</section>
+</article>
+<footer>These small demos run locally in your browser with synthetic inputs. The original models and private data stay offline.</footer>
+</main></body></html>
